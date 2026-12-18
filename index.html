@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Persönliche Website</title>
+<meta name="claude:search" content="Persönliche Website eines Lehramtsstudenten mit Lebenslauf, LinkedIn-Link und Übersicht seiner pädagogischen Arbeit. Besucher wechseln über Reiter in der Kopfzeile zwischen Über mich, Lebenslauf, Pädagogische Arbeit und Kontakt. Ruhiges, editoriales Portfolio-Design auf warmem Off-White mit Serifen-Überschriften und schmalen Akzentlinien.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=DM+Sans:wght@300;400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7f5f0,#161513);--ink:light-dark(#1a1a1a,#f1eee8);--mute:light-dark(#6b6b6b,#a9a59e);--line:light-dark(#e4e0d8,#2e2c28);--field:light-dark(#efece5,#211f1c);--acc:#e0673a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.7 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.serif{font-family:"Playfair Display",Georgia,serif;font-weight:400;margin:0;line-height:1.15}
+a{color:inherit}
+.wrap{max-width:920px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .bar{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,32px);display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px}
+.top .name{font-family:"Playfair Display",serif;font-size:19px;text-decoration:none;flex:none}
+.top nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.top nav a{flex:none;font-family:"Playfair Display",serif;font-size:15px;text-decoration:none;padding:10px 10px;min-height:44px;display:flex;align-items:center;border-bottom:1px solid transparent;color:var(--mute)}
+.top nav a[aria-selected=true]{color:var(--ink);border-color:var(--acc)}
+.top nav a:hover{color:var(--ink)}
+@media(max-width:640px){.top .bar{flex-direction:column;align-items:stretch;gap:0;padding-top:10px}.top nav{margin:0 -10px}}
+</style>
+<header class="top">
+  <div class="bar">
+    <a class="name" href="#ueber-mich">Berkay Barin</a>
+    <nav aria-label="Bereiche" role="tablist">
+      <a href="#ueber-mich" role="tab" data-t="ueber-mich">Über mich</a>
+      <a href="#lebenslauf" role="tab" data-t="lebenslauf">Lebenslauf</a>
+      <a href="#paedagogik" role="tab" data-t="paedagogik">Pädagogische Arbeit</a>
+      <a href="#kontakt" role="tab" data-t="kontakt">Kontakt</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+main section{display:none;padding-block:56px 80px}
+main section.on{display:block}
+.eyebrow{font-size:11px;font-weight:500;letter-spacing:.12em;color:var(--mute);margin:0 0 10px}
+h1{font-size:clamp(40px,7vw,56px);letter-spacing:-.02em;margin-bottom:32px}
+h2{font-size:clamp(28px,4vw,34px);text-align:center;padding-bottom:18px;margin-bottom:36px;border-bottom:1px solid var(--line)}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px;align-items:start}
+.photo{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;background:var(--field)}
+.links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--line);border-top:0}
+.links a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;font-size:13px;font-weight:500;text-decoration:none}
+.links a+a{border-left:1px solid var(--line)}
+.links a:hover{background:var(--field)}
+.links svg{width:15px;height:15px}
+.bio p{margin:0 0 16px;font-size:16px;color:var(--mute)}
+.bio b{font-weight:500;color:var(--ink)}
+.facts{margin:28px 0 0;padding:20px 0 0;border-top:1px solid var(--line);display:grid;gap:12px}
+.facts div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;font-size:14px}
+.facts dt{color:var(--mute)}
+.facts dd{margin:0;font-weight:400}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:5px 12px;border:1px solid var(--line);border-radius:999px}
+@media(max-width:700px){.intro{grid-template-columns:1fr}.photo{aspect-ratio:1/1}}
+</style>
+<main class="wrap">
+<section id="ueber-mich" role="tabpanel">
+  <p class="eyebrow">LEHRAMTSSTUDENT · GEOGRAPHIE UND ENGLISCH</p>
+  <h1>Berkay Barin</h1>
+  <div class="intro">
+    <div>
+      <img class="photo" src="photo.jpg" alt="Porträt von Berkay Barin" width="800" height="1000">
+      <div class="links">
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75V21h-4z"/></svg>LinkedIn</a>
+        <a href="mailto:berkay_barin@outlook.de"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></svg>Mail</a>
+      </div>
+    </div>
+    <div class="bio">
+      <p>Ich studiere <b>Lehramt für die Sekundarstufe I und II (B.Ed.)</b> mit den Fächern <b>Geographie und Englisch</b> an der <b>Universität Hamburg</b>.</p>
+      <p>Seit 2022 arbeite ich als <b>Schulbegleiter</b> für Kinder mit Inklusionsbedarf, zurzeit an der Stadtteilschule Flottbek. Ich unterstütze Schülerinnen und Schüler mit Lernschwierigkeiten im Schulalltag, begleite und schütze sie in Konfliktsituationen und suche gemeinsam mit ihnen nach Lösungen. Besonders wichtig ist mir dabei, ihr Selbstwertgefühl zu stärken.</p>
+      <p>Mein Abitur habe ich auf dem zweiten Bildungsweg am Abendgymnasium gemacht. An der Universität engagiere ich mich bei <b>Kreidestaub</b>, habe das Seminar <b>„Innovation und Lernreise“</b> geleitet und war Stellvertreter im <b>Transferbeirat der Erziehungswissenschaft</b>.</p>
+      <dl class="facts">
+        <div><dt>Sprachen</dt><dd>Deutsch und Türkisch (Muttersprachen), Englisch (C1–C2), Spanisch (B2)</dd></div>
+        <div><dt>Wohnort</dt><dd>Hamburg</dd></div>
+        <div><dt>Interessen</dt><dd>Töpfern, Theater, Kunst, Sprachaustausch, Arbeit mit Menschen</dd></div>
+      </dl>
+      <ul class="chips"><li>Konfliktlösung</li><li>Motivierende Gesprächsführung</li><li>Zwischenmenschliche Kommunikation</li><li>Teamfähigkeit</li><li>Belastbarkeit</li><li>Schnelle Auffassungsgabe</li></ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.entry{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;padding:24px 0;border-bottom:1px solid var(--line)}
+.entry:last-child{border-bottom:0}
+.meta{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:500;color:var(--mute)}
+.meta::before{content:"";width:22px;height:1px;background:var(--acc);flex:none}
+.entry h3{font-size:21px;font-weight:500}
+.entry p{margin:2px 0 0;font-size:15px;color:var(--mute)}
+.block{margin-bottom:48px}
+.block>.serif{font-size:22px;margin-bottom:4px}
+.skills{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.skills li{font-size:13px;padding:6px 14px;background:var(--field)}
+</style>
+<section id="lebenslauf" role="tabpanel">
+  <h2>Lebenslauf</h2>
+  <div class="block"><h3 class="serif">Bildung</h3><div id="edu"></div></div>
+  <div class="block"><h3 class="serif">Beruflicher Werdegang</h3><div id="exp"></div></div>
+  <div class="block"><h3 class="serif">Fertigkeiten</h3>
+    <ul class="skills"><li>Microsoft Excel</li><li>Microsoft Word</li><li>Microsoft PowerPoint</li><li>GIS (Geoinformationssysteme)</li></ul></div>
+</section>
+
+<style>
+.filter{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:-14px 0 20px}
+.filter button{min-height:40px;padding:6px 14px;border:1px solid var(--line);background:none;color:var(--mute);font:500 13px "DM Sans",sans-serif;cursor:pointer}
+.filter button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+</style>
+<section id="paedagogik" role="tabpanel">
+  <h2>Pädagogische Arbeit</h2>
+  <div class="filter" id="filter"></div>
+  <div id="ped"></div>
+</section>
+
+<style>
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.contact a{display:block;text-decoration:none;background:var(--field);padding:22px 24px}
+.contact a:hover{outline:1px solid var(--ink)}
+.contact .lbl{font-size:11px;font-weight:500;letter-spacing:.1em;color:var(--mute)}
+.contact .val{font-family:"Playfair Display",serif;font-size:20px;overflow-wrap:anywhere}
+.cta{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:12px;background:var(--ink);color:var(--bg);text-decoration:none;font-size:13px;font-weight:500}
+</style>
+<section id="kontakt" role="tabpanel">
+  <h2>Kontakt</h2>
+  <div class="contact">
+    <a href="mailto:berkay_barin@outlook.de"><div class="lbl">E-MAIL</div><div class="val">berkay_barin@outlook.de</div></a>
+    <a href="https://www.linkedin.com/" target="_blank" rel="noopener"><div class="lbl">LINKEDIN</div><div class="val">LinkedIn-Profil</div></a>
+  </div>
+  <a class="cta" href="mailto:berkay_barin@outlook.de">Nachricht schreiben</a>
+</section>
+
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);padding:24px 0;text-align:center;font-size:12px;color:var(--mute)}
+</style>
+<footer>© 2026 Berkay Barin</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const edu=[
+ ['10/2023 – heute','Lehramt Sekundarstufe I und II (B.Ed.)','Universität Hamburg – Geographie und Englisch'],
+ ['08/2021 – 07/2023','Abitur (Note 1,6)','Abendgymnasium Campus Zweiter Bildungsweg, Hamburg'],
+ ['08/2009 – 07/2016','Mittlere Schulreife (Note 1,3)','Wichern-Schule, Hamburg']
+];
+const exp=[
+ ['2025 – 2026','Stellvertretendes Mitglied im Transferbeirat','Erziehungswissenschaft, Universität Hamburg'],
+ ['Während des Studiums','Seminarleitung „Innovation und Lernreise“','Universität Hamburg'],
+ ['03/2022 – heute','Schulbegleiter','Hanseatic Kids, Hamburg – Stadtteilschule Flottbek'],
+ ['02/2020 – 06/2021','Ausbildung zum Operationstechnischen Assistenten (OTA)','Schön Klinik, Hamburg – Schwerpunkt Orthopädie und Endokrinologie, nicht abgeschlossen'],
+ ['01/2018 – 07/2021','Barista','Deathpresso, Hamburg']
+];
+const row=(m,t,d)=>`<article class="entry"><div class="meta">${esc(m)}</div><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`;
+document.getElementById('edu').innerHTML=edu.map(([w,t,d])=>row(w,t,d)).join('');
+document.getElementById('exp').innerHTML=exp.map(([w,t,d])=>row(w,t,d)).join('');
+
+const ped=[
+ {k:'Schulbegleitung',t:'Schulbegleiter für Kinder mit Inklusionsbedarf',m:'Hanseatic Kids · Stadtteilschule Flottbek · seit 03/2022',d:'Unterstützung von Schülerinnen und Schülern mit Lernschwierigkeiten im Schulalltag, Begleitung in Konflikten, gemeinsame Konfliktlösung und Stärkung des Selbstwerts.'},
+ {k:'Lehre',t:'Seminarleitung „Innovation und Lernreise“',m:'Universität Hamburg · während des Studiums',d:'Leitung des Seminars „Innovation und Lernreise“ an der Universität Hamburg.'},
+ {k:'Gremienarbeit',t:'Transferbeirat der Erziehungswissenschaft',m:'Universität Hamburg · 2025 – 2026',d:'Mitarbeit als Stellvertreter im Transferbeirat der Erziehungswissenschaft.'},
+ {k:'Engagement',t:'Mitglied bei Kreidestaub',m:'Universität Hamburg · während des Studiums',d:'Engagement in der Initiative Kreidestaub an der Universität Hamburg.'},
+ {k:'Schülervertretung',t:'Stellvertretender Schülerratsvorsitzender',m:'Abendgymnasium Campus Zweiter Bildungsweg · 03/2023 – 07/2023',d:'Vertretung der Interessen der Schülerschaft im Schülerrat.'},
+ {k:'Schülervertretung',t:'Stufensprecher',m:'Abendgymnasium Campus Zweiter Bildungsweg · 02/2023 – 07/2023',d:'Ansprechpartner und Sprecher für die eigene Jahrgangsstufe.'}
+];
+const kinds=['Alle',...new Set(ped.map(p=>p.k))];
+let cur='Alle';
+const fb=document.getElementById('filter'),pg=document.getElementById('ped');
+const draw=()=>{
+ fb.innerHTML=kinds.map(k=>`<button type="button" aria-pressed="${k===cur}" data-k="${esc(k)}">${esc(k)}</button>`).join('');
+ pg.innerHTML=ped.filter(p=>cur==='Alle'||p.k===cur).map(p=>row(p.k+' · '+p.m,p.t,p.d)).join('');
+};
+fb.addEventListener('click',e=>{const b=e.target.closest('button');if(b){cur=b.dataset.k;draw()}});
+draw();
+
+const ids=['ueber-mich','lebenslauf','paedagogik','kontakt'];
+const show=()=>{
+ const h=location.hash.slice(1),id=ids.includes(h)?h:ids[0];
+ document.querySelectorAll('main section').forEach(s=>s.classList.toggle('on',s.id===id));
+ document.querySelectorAll('.top nav a').forEach(a=>a.setAttribute('aria-selected',a.dataset.t===id));
+ scrollTo(0,0);
+};
+addEventListener('hashchange',show);
+show();
+}
+</script>
+</body>
+</html>
